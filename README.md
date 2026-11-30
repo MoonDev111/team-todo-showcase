@@ -1,52 +1,52 @@
-# 📋 Team ToDo — gestionnaire de tâches d'équipe
+# 📋 Team ToDo — team task manager
 
-> Outil interne de suivi des tâches développé pendant mon alternance, utilisé au quotidien par une équipe d'une quinzaine de personnes.
-> **Le code source est privé** : ce repo présente le projet, ses fonctionnalités et ses choix techniques.
+> Internal task-tracking tool built during my apprenticeship and used daily by a team of about fifteen people.
+> **The source code is private**: this repository presents the project, its features and its technical choices.
 
-![Aperçu de l'application](screenshots/98373374-04c8-42f1-8816-2f307dd54c4f.png)
+![App preview](screenshots/98373374-04c8-42f1-8816-2f307dd54c4f.png)
 
-## 🎯 Le problème
+## 🎯 The problem
 
-L'équipe suivait ses tâches de façon dispersée (mails, oral, fichiers partagés). Il fallait un outil simple pour :
-- attribuer une tâche à quelqu'un, ou la prendre soi-même en un clic,
-- voir d'un coup d'œil ce qui est à faire, en cours, en retard ou terminé,
-- garder un historique sans encombrer la vue principale.
+The team tracked its tasks in a scattered way (emails, word of mouth, shared files). We needed a simple tool to:
+- assign a task to someone, or take it yourself in one click,
+- see at a glance what is to do, in progress, overdue or done,
+- keep a history without cluttering the main view.
 
-## ✨ Fonctionnalités (V2 — web app)
+## ✨ Features (V2 — web app)
 
-- **Tableau Kanban** en 3 colonnes : *À prendre* / *En cours* / *Terminées*, avec une vue *Cartes* et une vue *Tableau*
-- **Actions rapides** sur chaque carte : « Je prends », « Terminé », assignation, priorisation
-- **Indicateurs** en en-tête : tâches à faire, en retard, sans personne assignée
-- **Alertes de retard** calculées à partir des deadlines (ex. « En retard (-6) »)
-- **Priorité** (faible / moyenne / haute) et **difficulté** notée en étoiles
-- **Tri** par numéro, deadline, priorité, difficulté ou date
-- Pages **Archives**, **Stats**, **Équipe** et **Journal** (historique des actions)
-- **Affichage mural** pour un écran dans l'open space
-- Authentification et rôles utilisateurs
+- **Kanban board** with 3 columns: *To take* / *In progress* / *Done*, with a *Cards* view and a *Table* view
+- **Quick actions** on each card: "I'll take it", "Done", assignment, prioritization
+- **Header indicators**: tasks to do, overdue, unassigned
+- **Overdue alerts** computed from deadlines (e.g. "Overdue (-6)")
+- **Priority** (low / medium / high) and **difficulty** rated with stars
+- **Sorting** by number, deadline, priority, difficulty or date
+- **Archives**, **Stats**, **Team** and **Log** pages (action history)
+- **Wall display** for a screen in the open space
+- Authentication and user roles
 
-## 🛠️ Évolution du projet
+## 🛠️ Project history
 
 ### V1 — Google Sheets + Apps Script
-- Feuille de tâches avec listes déroulantes (priorité, statut, difficulté, assignation)
-- Notifications par mail à l'attribution et à la clôture d'une tâche, avec envoi différé et annulation possible
-- Archivage et suppression par case à cocher
-- Web App d'affichage mural avec compteurs façon split-flap, rafraîchissement calé sur les heures ouvrables
-- Robustesse : `LockService` contre les exécutions concurrentes, nettoyage des triggers orphelins, feuilles de logs et de stats
-- Limite rencontrée : les **quotas d'envoi Gmail** → motivation pour passer à une vraie application
+- Task sheet with drop-down lists (priority, status, difficulty, assignee)
+- Email notifications when a task is assigned or closed, with delayed sending and the option to cancel
+- Archiving and deletion via checkboxes
+- Wall-display Web App with split-flap style counters, refresh aligned with business hours
+- Robustness: `LockService` against concurrent executions, cleanup of orphan triggers, log and stats sheets
+- Limit reached: **Gmail sending quotas** → the reason to move to a real application
 
-### V2 — Web app Next.js
-Reprise complète du tableur sous forme d'application web dédiée : interface plus fluide, données structurées en base, plus aucune dépendance aux quotas Google.
+### V2 — Next.js web app
+Full rewrite of the spreadsheet as a dedicated web application: smoother interface, structured data in a database, and no more dependency on Google quotas.
 
 ## 🧰 Stack
 
-`Next.js` · `React` · `Prisma` — *V1 : Google Apps Script, Google Sheets*
+`Next.js` · `React` · `Prisma` — *V1: Google Apps Script, Google Sheets*
 
-## 📈 Ce que j'en retiens
+## 📈 What I learned
 
-- Concevoir un outil pour de vrais utilisateurs, non techniques, et l'itérer avec leurs retours
-- Gérer les limites d'une plateforme (quotas, triggers, concurrence) puis savoir quand en changer
-- Faire évoluer un prototype de tableur vers une application à part entière
+- Designing a tool for real, non-technical users and iterating on their feedback
+- Handling a platform's limits (quotas, triggers, concurrency), then knowing when to move on
+- Growing a spreadsheet prototype into a full application
 
 ---
 
-*Projet réalisé dans un cadre professionnel. Code non public.*
+*Project carried out in a professional context. Code not public.*
