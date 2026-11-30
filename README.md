@@ -3,6 +3,8 @@
 > Outil interne de suivi des tâches développé pendant mon alternance, utilisé au quotidien par une équipe d'une quinzaine de personnes.
 > **Le code source est privé** : ce repo présente le projet, ses fonctionnalités et ses choix techniques.
 
+![Aperçu de l'application](screenshots/98373374-04c8-42f1-8816-2f307dd54c4f.png)
+
 ## 🎯 Le problème
 
 L'équipe suivait ses tâches de façon dispersée (mails, oral, fichiers partagés). Il fallait un outil simple pour :
